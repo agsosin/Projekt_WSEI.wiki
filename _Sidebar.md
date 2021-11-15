@@ -22,7 +22,7 @@
 
 [slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
 [struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
-[info]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#najwazniejsze-informacje
+[info]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-najważniejszych-informacji
 [raport]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#raport
 [zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
