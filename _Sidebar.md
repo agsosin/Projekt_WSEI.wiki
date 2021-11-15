@@ -1,11 +1,11 @@
 # Dokumentacja techniczna systemu BI
- [1. Słownik][slownik]_
- [2. Struktura dokumentacji systemu][struktura]
- [3. User manual][usermanual]
+ [1. Słownik][slownik]<br>
+ [2. Struktura dokumentacji systemu][struktura]<br>
+ [3. User manual][usermanual]<br>
 
- Metryka dokumentu
-[* Historia zmian][historia]
-[* Aktualizacje i przeglądy dokumentu][aktualizacje]
+ Metryka dokumentu<br>
+[* Historia zmian][historia]<br>
+[* Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
 [slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
 [struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
