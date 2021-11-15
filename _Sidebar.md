@@ -1,9 +1,9 @@
 # Dokumentacja systemu BI
-[Dokumentacja techniczna][dok-tech]<br>
-[Dokumentacja utrzymaniowa][dok-sus]<br>
-[User manual][usermanual]<br>
-[Słownik][slownik]<br>
- Metryka dokumentu<br>
+[1. Dokumentacja techniczna][dok-tech]<br>
+[2. Dokumentacja utrzymaniowa][dok-sus]<br>
+[3. User manual][usermanual]<br>
+[4. Słownik][slownik]<br>
+[ 5. Metryka dokumentu][metryka]<br>
 [* Historia zmian][historia]<br>
 [* Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
@@ -14,3 +14,4 @@
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-tech
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
+[metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/metryka
