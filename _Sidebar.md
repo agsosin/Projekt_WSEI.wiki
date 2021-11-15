@@ -1,8 +1,8 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Dokumentacja techniczna systemu BI
+1.  [Słownik][slownik]
+2.  [Struktura dokumentacji systemu][techdocs]
+3.  [User manual][usermanual]
 
-[home]: https://github.com/agsosin/Projekt_WSEI/wiki/home
-[techdocs]: https://github.com/agsosin/Projekt_WSEI/wiki/technical-documentation
+[slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
+[struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
