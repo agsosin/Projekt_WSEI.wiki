@@ -1,9 +1,9 @@
 # Dokumentacja techniczna systemu BI
-###  [1. Słownik][slownik]
-### [2. Struktura dokumentacji systemu][struktura]
-### [3. User manual][usermanual]
+  [1. Słownik][slownik]
+ [2. Struktura dokumentacji systemu][struktura]
+ [3. User manual][usermanual]
 
-### Metryka dokumentu
+ Metryka dokumentu
 [* Historia zmian][historia]
 [* Aktualizacje i przeglądy dokumentu][aktualizacje]
 
