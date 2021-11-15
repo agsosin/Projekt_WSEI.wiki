@@ -1,0 +1,1 @@
+[tu powstanie diagram dokumentacji, jak już będziemy zmierzać ku końcowi]
