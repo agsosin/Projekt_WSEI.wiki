@@ -1,5 +1,5 @@
 # Dokumentacja techniczna systemu BI
-  [1. Słownik][slownik]
+ [1. Słownik][slownik]_
  [2. Struktura dokumentacji systemu][struktura]
  [3. User manual][usermanual]
 
