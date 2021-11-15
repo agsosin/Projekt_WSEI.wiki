@@ -5,11 +5,18 @@
 2. [Źródła danych][Zrodla]
     * [Informacje w raporcie][info-raport]
     * [Metryki i wskaźniki][metrics]
-2. [Dokumentacja techniczna][dok-tech]<br>
-[Dokumentacja utrzymaniowa][dok-sus]<br>
-[User manual][usermanual]<br>
-[Słownik][slownik]<br>
-[Metryka dokumentu][metryka]<br>
+3. [Struktura bazodanowa][struktura-bd]
+    * Struktura plików
+    * Częstotliwość odświeżania danych
+4. [Wizualizacja Power BI][powerBI]
+    * Filtry
+    * Design
+    * Przykładowe raporty
+5. [Dokumentacja techniczna][dok-tech]<br>
+6. [Dokumentacja utrzymaniowa][dok-sus]<br>
+7. [User manual][usermanual]<br>
+8. [Słownik][slownik]<br>
+9. [Metryka dokumentu][metryka]<br>
     * [Historia zmian][historia]<br>
     * [Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
@@ -23,6 +30,8 @@
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
+[struktura-bd]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa
+[powerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-tech
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/metryka
