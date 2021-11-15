@@ -10,8 +10,8 @@
 [User manual][usermanual]<br>
 [Słownik][slownik]<br>
 [Metryka dokumentu][metryka]<br>
-* [Historia zmian][historia]_<br>
-* [Aktualizacje i przeglądy dokumentu][aktualizacje]_<br>
+    * [Historia zmian][historia]<br>
+    * [Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
 [slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
 [struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
