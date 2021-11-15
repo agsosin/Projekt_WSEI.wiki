@@ -28,7 +28,7 @@
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
 [metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wskazniki
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
-[metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
+[historia]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
 [struktura-bd]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa
 [powerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI
