@@ -3,6 +3,7 @@
     *  [Podsumowanie najważniejszych informacji][info]
     *  [Podsumowanie raportu][raport]
 2. [Źródła danych][Zrodla]
+    * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
     * [Metryki i wskaźniki][metrics]
 3. [Struktura bazodanowa][struktura-bd]
@@ -25,6 +26,7 @@
 [info]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-najważniejszych-informacji
 [raport]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-raportu
 [zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla
+[dane-zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#finalne-źródła-danych
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
 [metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wskazniki
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
