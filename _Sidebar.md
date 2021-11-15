@@ -3,7 +3,7 @@
 [2. Dokumentacja utrzymaniowa][dok-sus]<br>
 [3. User manual][usermanual]<br>
 [4. Słownik][slownik]<br>
-[5. Metryka dokumentu][metryka]
+[5. Metryka dokumentu][metryka]<br>
 _[Historia zmian][historia]_<br>
 _[Aktualizacje i przeglądy dokumentu][aktualizacje]_<br>
 
