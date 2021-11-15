@@ -4,8 +4,8 @@
 [3. User manual][usermanual]<br>
 [4. Słownik][slownik]<br>
 [5. Metryka dokumentu][metryka]<br>
-[- Historia zmian][historia]<br>
-[- Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
+[  - Historia zmian][historia]<br>
+[  - Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
 [slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
 [struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
