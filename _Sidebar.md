@@ -36,4 +36,4 @@
 [powerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-tech
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
-[metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/metryka
+[metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka
