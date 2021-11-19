@@ -2,7 +2,7 @@
 | Wersja | Data | Wprowadzający zmianę | Opis zmiany |
 | --- | --- | --- | --- |
 | 0.1 | 15.11.2021 | Agnieszka Sosin | Pierwszy draft |
-|0.2.|19.11.2021|Dawid Mikoś|Dodanie wymagań technicznych do dokumentacji|
+|0.2|19.11.2021|Dawid Mikoś|Dodanie wymagań technicznych do dokumentacji|
 |||||
 
 ###  Aktualizacje i przeglądy dokumentu
