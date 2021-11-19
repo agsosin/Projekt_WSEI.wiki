@@ -34,6 +34,6 @@
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
 [struktura-bd]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa
 [powerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI
-[dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-tech
+[dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka
