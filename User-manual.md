@@ -19,4 +19,6 @@ Kroki oznaczone asteriskiem (*) mogą wymagać wsparcia IT support.
      * W pasek wyszukiwania wpisz _Power BI_
      * Jeżeli _Power BI_ nie jest wyświetlone jako aplikacja, zainstaluj ją zgodnie z instrukcją dostępną [tutaj](https://powerbi.microsoft.com/pl-pl/downloads/)
 
+# 2. Konfiguracja
+
 
