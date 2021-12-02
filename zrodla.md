@@ -19,6 +19,7 @@ Na dane dotyczące wirusa SARS-COV-2 składają się:
  * ilość testów na COVID,
  * szczepienia.
 
+
 Na dane dotyczące przyczyn śmierci składają się:
  * skażone źródła wody,
  * złe warunki sanitarne,
@@ -36,8 +37,16 @@ Na dane dotyczące przyczyn śmierci składają się:
  * dieta uboga w warzywa,
  * seks bez zabezpieczenia,
  * niska aktywność fizyczna,
- * wysoki poziom glukozy w osoczu na czczo,
+ * wysoki poziom glukozy,
  * wysoki poziom cholesterolu,
  * wysoki wskaźnik masy ciała,
-
+ * wysokie ciśnienie,
+ * niedobór żelaza, 
+ * niedobór witaminy A,
+ * niska gęstość mineralna kości,
+ * zanieczyszczenia powietrza,
+ * zanieczyszczenie powietrza poza domostwem,
+ * dieta bogata w sodę,
+ * dieta uboga w pełne ziarna,
+ * dieta uboga w orzechy i ziarna.
 
