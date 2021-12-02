@@ -12,4 +12,4 @@
 | **Częstotliwość przeglądu dokumentu** | Nie rzadziej niż raz na 2 lata |
 | **Data ostatniego przeglądu** | TBU |
 | **Odpowiedzialność za przegląd dokumentu** | X-Force |
-| **Kontakt w sprawie aktualizacji**| agnieszka.sosin@microsoft.wsei.edu.pl |
+| **Kontakt w sprawie aktualizacji**| justyna.wieczorek@microsoft.wsei.edu.pl |
