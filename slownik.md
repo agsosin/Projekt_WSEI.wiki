@@ -1,3 +1,5 @@
 | Słowo | Opis |
 |---| ---|
-|To jest słowo | A to opis |
+|SSMS | SQL Server Management Studio |
+|SSIS | SQL Server Integration Services |
+|||
