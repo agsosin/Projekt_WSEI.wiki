@@ -15,6 +15,8 @@ Kroki oznaczone asteriskiem (*) mogą wymagać wsparcia IT support.
      * Wejdź do panelu sterowania (_control panel_)
      * Sprawdź, czy w programach znajduje się _Microsoft SQL Server Integration Services Project_
      * Jeżeli _control panel_ nie wyświetla takiego narzędzia, zainstaluj je zgodnie z instrukcją dostępną [tutaj](https://docs.microsoft.com/en-us/sql/integration-services/install-windows/install-integration-services?view=sql-server-ver15)
-
+  5. Upewnij się, że na Twoim komputerze zainstalowany jest _Power BI_
+     * W pasek wyszukiwania wpisz _Power BI_
+     * Jeżeli _Power BI_ nie jest wyświetlone jako aplikacja, zainstaluj ją zgodnie z instrukcją dostępną [tutaj](https://powerbi.microsoft.com/pl-pl/downloads/)
 
 
