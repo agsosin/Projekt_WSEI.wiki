@@ -18,5 +18,5 @@ Kroki oznaczone asteriskiem (*) mogą wymagać wsparcia IT support.
 # 2. Konfiguracja
   1. Pobierz pliki z poniższych lokalizacji za pomocą przycisku _download_ . Zapisz je w folderze _Pobrane_, utworzonym w punkcie 1.1.
      * [do uzupełnienia]
-  2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [Tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
+  2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
