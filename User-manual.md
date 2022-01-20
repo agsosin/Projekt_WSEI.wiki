@@ -20,3 +20,8 @@ Kroki oznaczone asteriskiem (*) mogą wymagać wsparcia IT support.
      * [do uzupełnienia]
   2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
+# 3. Pierwsze uruchomienie
+
+# 4. Połączenie z Power BI
+
+# 5. Odświeżenie danych
