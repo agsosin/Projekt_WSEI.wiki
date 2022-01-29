@@ -33,6 +33,10 @@
        * Zapisz plik w folderze _Pobrane_; nie zmieniaj nazwy pliku
 
          <img src="https://i.ibb.co/Cms2rKv/Zapisz-przyczyny.png" alt="Zapisz-przyczyny" height="200">
+
+     * <a name="influenza">[Dane dotyczące zachorowalności na grypę](https://www.kaggle.com/lachmann12/weekly-influenza-reports-by-country)</a>
+         * Do pobrania danych potrzebne jest konto - można zalogować się kontem google
+
   2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
 # 3. Pierwsze uruchomienie
