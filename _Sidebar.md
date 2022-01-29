@@ -20,6 +20,7 @@
    * [Przygotowanie lokalizacji danych][Lokalizacja]
      * [Pobranie danych dot. śmierci z podziałem na ryzyka][Death]
      * [Pobranie danych dot. zachorowalności na grypę][influenza]
+     * [Pobranie danych dot. HDI][hdi]
 8. [Słownik][slownik]<br>
 9. [Metryka dokumentu][metryka]<br>
     * [Historia zmian][historia]<br>
@@ -39,6 +40,7 @@
 [Lokalizacja]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#2-przygotowanie-lokalizacji-danych
 [Death]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#death
 [influenza]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#influenza
+[hdi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#HDI
 
 [historia]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
