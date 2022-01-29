@@ -23,8 +23,16 @@
   3. Pobierz pliki z poniższych lokalizacji i zapisz je w folderze _Pobrane_, utworzonym w punkcie 1.1. Nie zmieniaj nazwy pobranych plików.
      * [Liczba śmierci z podziałem na czynniki ryzyka](https://ourworldindata.org/grapher/number-of-deaths-by-risk-factor?country=~OWID_WRL)
        * Kliknij przycisk _DOWNLOAD_ poniżej grafu
-<img src="https://i.ibb.co/Z6cvMT2/Download-przyczyny.png" height="100">
 
+         <img src="https://i.ibb.co/Z6cvMT2/Download-przyczyny.png" height="100">
+
+       * Wybierz opcję _FULL DATA CSV_ i ponownie kliknij _DOWNLOAD_ 
+
+         <img src="https://i.ibb.co/QrR3DXR/Download-csv-przyczyny.png" height="130">
+
+       * Zapisz plik w folderze _Pobrane_; nie zmieniaj nazwy pliku
+
+         <img src="https://i.ibb.co/Cms2rKv/Zapisz-przyczyny.png" alt="Zapisz-przyczyny" height="200">
   2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
 # 3. Pierwsze uruchomienie
