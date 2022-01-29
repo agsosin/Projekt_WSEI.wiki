@@ -35,7 +35,19 @@
          <img src="https://i.ibb.co/Cms2rKv/Zapisz-przyczyny.png" alt="Zapisz-przyczyny" height="200">
 
      * <a name="influenza">[Dane dotyczące zachorowalności na grypę](https://www.kaggle.com/lachmann12/weekly-influenza-reports-by-country)</a>
-         * Do pobrania danych potrzebne jest konto - można zalogować się kontem google
+         * Pobierz plik klikając ikonę _download_
+
+           <img src="https://i.ibb.co/bQb00VC/Influenza-download.png" height="150">
+
+         * Jeżeli nie jesteś zalogowany w platformie Kaggle, zostaniesz przekierowany na stronę logowania / rejestracji. Wybierz dogodną dla siebie metodę dostępu do platformy. Po zalogowaniu do platformy wciśnij ponownie ikonę _download_
+
+           <img src="https://i.ibb.co/zJQXQmw/Influenza-account.png" height="220">
+
+         * Zapisz plik w folderze _pobrane_, nie zmieniając nazwy pliku
+
+           <img src="https://i.ibb.co/bQb00VC/Influenza-download.png" height="150">
+
+     * <a name="HDI">[Wskaźnik rozwoju społecznego](http://hdr.undp.org/en/indicators/137506)<a>
 
   2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
