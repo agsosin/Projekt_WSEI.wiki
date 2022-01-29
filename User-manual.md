@@ -21,7 +21,7 @@
 <img src="https://i.ibb.co/zJZsH43/Struktura-folderu.png" height="150">
 
   3. Pobierz pliki z poniższych lokalizacji i zapisz je w folderze _Pobrane_, utworzonym w punkcie 1.1. Nie zmieniaj nazwy pobranych plików.
-     * [Liczba śmierci z podziałem na czynniki ryzyka](https://ourworldindata.org/grapher/number-of-deaths-by-risk-factor?country=~OWID_WRL)
+     * <a name="death">[Liczba śmierci z podziałem na czynniki ryzyka](https://ourworldindata.org/grapher/number-of-deaths-by-risk-factor?country=~OWID_WRL)</a>
        * Kliknij przycisk _DOWNLOAD_ poniżej grafu
 
          <img src="https://i.ibb.co/Z6cvMT2/Download-przyczyny.png" height="100">
