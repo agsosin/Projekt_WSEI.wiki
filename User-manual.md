@@ -43,15 +43,25 @@
 
            <img src="https://i.ibb.co/zJQXQmw/Influenza-account.png" height="220">
 
-         * Zapisz plik w folderze _pobrane_, nie zmieniając nazwy pliku
+         * Zapisz plik w folderze _Pobrane_, nie zmieniając nazwy pliku
 
            <img src="https://i.ibb.co/bQb00VC/Influenza-download.png" height="150">
 
-     * <a name="HDI">[Wskaźnik rozwoju społecznego](http://hdr.undp.org/en/indicators/137506)<a>
+     * <a name="HDI">[Wskaźnik rozwoju społecznego (HDI)](http://hdr.undp.org/en/indicators/137506)<a>
 
-  2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
+         * Kliknij przycisk _download data_ w prawym górnym rogu
+
+        <img src="https://i.ibb.co/fXNhmgd/HDI-download.png" height="100">
+
+         * Zapisz plik w folderze _Pobrane_, nie zmieniając nazwy pliku
+
+         <img src="https://i.ibb.co/5YHM216/HDI-zapisz.png" height="200">
+
+
 
 # 3. Pierwsze uruchomienie
+
+  2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
 
 # 4. Połączenie z Power BI
 
