@@ -3,6 +3,7 @@
   1. Upewnij się, że na Twoim komputerze zainstalowana jest instancja _SQl server_ 
      * W oknie wyszukiwania wpisz _SQL server_
      * Jeżeli nie widzisz instancji _SQL server_, zainstaluj ją zgodnie z instrukcją dostępną [tutaj](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb?view=sql-server-ver15)
+     Uwaga: instancja _SQL server_ musi być ustawiona na logowanie metodą _Windows Authentication_
   2. Upewnij się, że na Twoim komputerze zainstalowany jest _SQL Server Integration Services_ 
      * Wejdź do panelu sterowania (_control panel_)
      * Sprawdź, czy w programach znajduje się _Microsoft SQL Server Integration Services Project_
@@ -57,11 +58,39 @@
 
          <img src="https://i.ibb.co/5YHM216/HDI-zapisz.png" height="200">
 
+     Uwaga: jeżeli któryś z plików nie będzie pobrany, program wyświetli informację.
 
 
 # 3. Pierwsze uruchomienie
+  1. Uruchom Visual Studio
+     * Ze strony [projektu](https://github.com/agsosin/Projekt_WSEI) pobierz folder _paczki_robaczki_
+     * Uruchom program _Visual Studio_ jako administrator (opcja wyświetla się po kliknięciu prawym przyciskiem myszy)
 
-  2. Zaktualizuj lokalizację folderów utworzonych w punkcie 1.1. za pomocą kroków opisanych [tutaj](https://www.google.pl/search?q=Trzeba+stworzy%C4%87+manual)
+       <img src="https://i.ibb.co/BBndn92/VS-administrator.png" height="200">
+
+     * Użyj ścieżki _File_ -> _Open_ -> _Project/Solution..._
+
+       <img src="https://i.ibb.co/Y3N5HkP/Open-solution.png" height="125">
+
+     * Z folderu pobranego w kroku 3.1. wybierz plik _paczki_robaczki.sln_ i kliknij _Open_
+
+  1. Zaktualizuj zmienne
+     * W _solution explorer_ -> _Connection Managers_ najedź myszką na _Your SQL server.conmgr_ . Naciśnij prawym przyciskiem myszy i wybierz _Open_
+      
+       <img src="https://i.ibb.co/nrZQSDF/SQL-server-open.png" height="200">
+
+     * Zmień nazwę serwera na własną i kliknij _OK_
+
+       <img src="https://i.ibb.co/WghmFFx/Change-server-name.png" height="200">
+        
+       Jest to ta sama nazwa, która wyświetla się przy uruchomieniu SQL Server Management Studio
+       
+       <img src="https://i.ibb.co/2N3kMcf/SQL-Server-Management-Studio.png" height="200">
+
+     * W _Solution Explorer_ kliknij dwukrotnie lewym przyciskiem myszy na _Project.params. Następnie zmień wartość FiPath miejsce robocze wyznaczone w punkcie 2.1 (folder główny) - zrobisz to klikając lewym przyciskiem myszy w obecne _value_
+
+       <img src="https://i.ibb.co/VpZq9kK/Foldery.png" height="200">
+
 
 # 4. Połączenie z Power BI
 
