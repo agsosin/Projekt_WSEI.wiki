@@ -21,6 +21,7 @@
      * [Pobranie danych dot. śmierci z podziałem na ryzyka][Death]
      * [Pobranie danych dot. zachorowalności na grypę][influenza]
      * [Pobranie danych dot. HDI][hdi]
+   * [Pierwsze uruchomienie][firstuse]
 8. [Słownik][slownik]<br>
 9. [Metryka dokumentu][metryka]<br>
     * [Historia zmian][historia]<br>
@@ -41,6 +42,7 @@
 [Death]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#death
 [influenza]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#influenza
 [hdi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#HDI
+[firstuse]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#3-pierwsze-uruchomienie
 
 [historia]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
