@@ -75,21 +75,16 @@
      * Z folderu pobranego w kroku 3.1. wybierz plik _paczki_robaczki.sln_ i kliknij _Open_
 
   1. Zaktualizuj zmienne
-     * W _solution explorer_ -> _Connection Managers_ najedź myszką na _Your SQL server.conmgr_ . Naciśnij prawym przyciskiem myszy i wybierz _Open_
-      
-       <img src="https://i.ibb.co/nrZQSDF/SQL-server-open.png" height="200">
-
-     * Zmień nazwę serwera na własną i kliknij _OK_
-
-       <img src="https://i.ibb.co/WghmFFx/Change-server-name.png" height="200">
-        
-       Jest to ta sama nazwa, która wyświetla się przy uruchomieniu SQL Server Management Studio
-       
-       <img src="https://i.ibb.co/2N3kMcf/SQL-Server-Management-Studio.png" height="200">
-
-     * W _Solution Explorer_ kliknij dwukrotnie lewym przyciskiem myszy na _Project.params. Następnie zmień wartość FiPath miejsce robocze wyznaczone w punkcie 2.1 (folder główny) - zrobisz to klikając lewym przyciskiem myszy w obecne _value_
+     * W _Solution Explorer_ kliknij dwukrotnie lewym przyciskiem myszy na _Project.params. 
+       * W miejsce wartości zmiennej _FiPath_ miejsce robocze wyznaczone w punkcie 2.1 (folder główny) - zrobisz to klikając lewym przyciskiem myszy w obecne _value_
 
        <img src="https://i.ibb.co/VpZq9kK/Foldery.png" height="200">
+
+       * W miejsce wartości zmiennej _SQL_Server_Name_ wpisz nazwę swojego serwera SQL. Jest to ta sama nazwa, która wyświetla się przy uruchomieniu _SQL Server Management Studio_
+ 
+         <img src="https://i.ibb.co/KXYKyTQ/SQL-Server-Management-Studio.png" height="250">
+
+
 
 
 # 4. Połączenie z Power BI
