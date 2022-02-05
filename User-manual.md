@@ -2,8 +2,8 @@
 
   1. Upewnij się, że na Twoim komputerze zainstalowana jest instancja _SQl server_ 
      * W oknie wyszukiwania wpisz _SQL server_
-     * Jeżeli nie widzisz instancji _SQL server_, zainstaluj ją zgodnie z instrukcją dostępną [tutaj](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb?view=sql-server-ver15)
-     Uwaga: instancja _SQL server_ musi być ustawiona na logowanie metodą _Windows Authentication_
+     * Jeżeli nie widzisz instancji _SQL server_, zainstaluj ją zgodnie z instrukcją dostępną [tutaj](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb?view=sql-server-ver15)<br>
+     <b>Uwaga:</b> instancja _SQL server_ musi być ustawiona na logowanie metodą _Windows Authentication_
   2. Upewnij się, że na Twoim komputerze zainstalowany jest _SQL Server Integration Services_ 
      * Wejdź do panelu sterowania (_control panel_)
      * Sprawdź, czy w programach znajduje się _Microsoft SQL Server Integration Services Project_
@@ -58,7 +58,7 @@
 
          <img src="https://i.ibb.co/5YHM216/HDI-zapisz.png" height="200">
 
-     Uwaga: jeżeli któryś z plików nie będzie pobrany, program wyświetli informację.
+          <br><b>Uwaga:</b> jeżeli któryś z plików nie będzie pobrany, program wyświetli informację.
 
 
 # 3. Pierwsze uruchomienie
@@ -84,7 +84,8 @@
  
          <img src="https://i.ibb.co/KXYKyTQ/SQL-Server-Management-Studio.png" height="250">
 
-
+       * W miejsce wartości zmiennej _Database_ wpisz nazwę bazy danych, która zostanie utworzona przez projekt. 
+         <br><b>Uwaga:</b> Pierwsze uruchomienie spowoduje usunięcie bazy, jeżeli taka istnieje, oraz zastąpienie jej plikami związanymi z projektem. Upewnij się, że wartość zmiennej _Database_ nie przedstawia jednej z już istniejących w SSMS baz danych.
 
 
 # 4. Połączenie z Power BI
