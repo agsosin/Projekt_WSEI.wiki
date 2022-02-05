@@ -74,7 +74,7 @@
 
      * Z folderu pobranego w kroku 3.1. wybierz plik _paczki_robaczki.sln_ i kliknij _Open_
 
-  1. Zaktualizuj zmienne
+  2. Zaktualizuj zmienne
      * W _Solution Explorer_ kliknij dwukrotnie lewym przyciskiem myszy na _Project.params. 
        * W miejsce wartości zmiennej _FiPath_ miejsce robocze wyznaczone w punkcie 2.1 (folder główny) - zrobisz to klikając lewym przyciskiem myszy w obecne _value_
 
@@ -87,6 +87,7 @@
        * W miejsce wartości zmiennej _Database_ wpisz nazwę bazy danych, która zostanie utworzona przez projekt. 
          <br><b>Uwaga:</b> Pierwsze uruchomienie spowoduje usunięcie bazy, jeżeli taka istnieje, oraz zastąpienie jej plikami związanymi z projektem. Upewnij się, że wartość zmiennej _Database_ nie przedstawia jednej z już istniejących w SSMS baz danych.
 
+  3. Uruchom ponownie _Visual Studio_, jak opisano w kroku 3.1.
 
 # 4. Połączenie z Power BI
 
