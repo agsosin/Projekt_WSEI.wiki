@@ -14,4 +14,4 @@ Na pliki składają się:
    * Tabela krajów według pełnej nazwy, nazwy ISO (trzyliterowe), kontynentu i regionu
 
 # Podsumowanie raportu
-Na podstawie plików przekształconych za pomocą paczek (Python) oraz bazy utworzonej za pomocą SSMS, raporty przedstawiają zależności pomiędzy zastosowanymi środkami i wskaźnikami a przewidywanym / obecnym wskazaniem zachorowalności na COVID. Dane wizualizowane są za pomocą Power BI.
+Pliki przekształcane są za pomocą SSIS i przekazywane za jego pomocą do bazy danych SQL. Na podstawie tak przetworzonych danych, raport przedstawia wizualizację wybranych zależności pomiędzy zastosowanymi środkami i wskaźnikami a przewidywanym / obecnym wskazaniem zachorowalności na COVID. 
