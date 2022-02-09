@@ -1,4 +1,4 @@
-# Podsumowanie najważniejszych informacji
+# Najważniejsze informacje
 Pliki zewnętrzne (pliki płaskie) są przekształcane za pomocą kodu i składowane w repozytorium lokalnym (sprawdź Manual -> Wymagania).
 Na pliki składają się:
    * [dane dotyczące wirusa SARS-COV-2](https://ourworldindata.org/coronavirus)
@@ -14,4 +14,4 @@ Na pliki składają się:
    * Tabela krajów według pełnej nazwy, nazwy ISO (trzyliterowe), kontynentu i regionu
 
 # Podsumowanie raportu
-Pliki przekształcane są za pomocą SSIS i przekazywane za jego pomocą do bazy danych SQL. Na podstawie tak przetworzonych danych, raport przedstawia wizualizację wybranych zależności pomiędzy zastosowanymi środkami i wskaźnikami a przewidywanym / obecnym wskazaniem zachorowalności na COVID. 
+Pliki przekształcane są za pomocą SSIS i przekazywane za jego pomocą do bazy danych SQL. Z 10 plików wsadowych, 6 pobieranych jest za pomocą paczek, 1 jest utworzony ze skryptu, a 3 użytkownik musi pobrać ręcznie zgodnie z instrukcją. Na podstawie tak przetworzonych danych, raport przedstawia wizualizację wybranych zależności pomiędzy zastosowanymi środkami i wskaźnikami a przewidywanym / obecnym wskazaniem zachorowalności na COVID. 
