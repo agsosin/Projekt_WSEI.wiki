@@ -6,6 +6,7 @@
     * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
     * [Metryki i wskaźniki][metrics]
+3. [Przetworzenie danych][transform]
 3. [Struktura bazodanowa][struktura-bd]
     * [Struktura plików][strplikow]
     * [Częstotliwość odświeżania danych][refresh]
@@ -38,6 +39,7 @@
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
 [metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wska%C5%BAniki
 
+[transform]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
 [Wymagania]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#1-wymagania1
 [Lokalizacja]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#2-przygotowanie-lokalizacji-danych
