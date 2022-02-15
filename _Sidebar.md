@@ -8,7 +8,7 @@
     * [Metryki i wskaźniki][metrics]
 3. [Struktura bazodanowa][struktura-bd]
     * [Struktura plików][strplikow]
-    * Częstotliwość odświeżania danych
+    * [Częstotliwość odświeżania danych][refresh]
 4. [Wizualizacja Power BI][powerBI]
     * Filtry
     * Design
@@ -32,6 +32,7 @@
 [info]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-najważniejszych-informacji
 [raport]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-raportu
 [strplikow]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa#struktura-plik%C3%B3w
+[refresh]: https://github.com/agsosin/Projekt_WSEI/wiki/Struktura-bazodanowa#cz%C4%99stotliwo%C5%9B%C4%87-od%C5%9Bwie%C5%BCania-danych
 [zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla
 [dane-zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#finalne-źródła-danych
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
