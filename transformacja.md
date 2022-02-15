@@ -1,0 +1,2 @@
+# Przetworzenie plików dotyczących COVID
+
