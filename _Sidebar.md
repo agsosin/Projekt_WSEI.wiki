@@ -15,7 +15,6 @@
     * Design
     * Przykładowe raporty
 5. [Dokumentacja techniczna][dok-tech]<br>
-6. [Dokumentacja utrzymaniowa][dok-sus]<br>
 7. [User manual][usermanual]<br>
    * [Wymagania][Wymagania]
    * [Przygotowanie lokalizacji danych][Lokalizacja]
