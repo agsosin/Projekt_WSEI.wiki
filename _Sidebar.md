@@ -34,7 +34,7 @@
 [zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla
 [dane-zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#finalne-źródła-danych
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
-[metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wskazniki
+[metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wska%C5%BAniki
 
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
 [Wymagania]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#1-wymagania1
