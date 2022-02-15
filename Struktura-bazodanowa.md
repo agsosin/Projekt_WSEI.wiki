@@ -12,4 +12,17 @@ Wspólną wartością dla wszystkich tabel jest trzyznakowy kod ISO reprezentuj�
 
 
 # Częstotliwość odświeżania danych
-[wszystko poza ovid - raz rocznie, ovid raz na tydzień]
+Z wyjątkiem tabeli dotyczącej danych COVID, tabele odświeżane są jednorazowo, przy pierwszym uruchomieniu bazy.
+Trzy spośród plików muszą zostać pobrane ręcznie przez użytkownika, jak to opisano w manualu.
+
+Dane dotyczące COVID procesowane są w okresach cotygodniowych. Ze względu na zmienność danych i poprawki wprowadzane z tygodnia na tydzień, dane aktualizowane są poprzez usunięcie i ponowne załadowanie danych w konkretnej tabeli.
+
+Dane dotyczące wykorzystanych wskaźników dotyczą ostatniego roku, w którym dane były kompletne w przynajmniej 75%. Dla danych użytych podczas tworzenia projektu były to odpowiednio:
+* Rok 2020 dla gęstości zaludnienia
+* Rok 2019 dla współczynnika śmiertelności
+* Rok 2020 dla ogółu zaludnienia
+* Rok 2020 dla populacji miejskiej
+* Rok 2018 dla przyjazdów turystycznych
+* Rok 2019 dla wskaźnika rozwoju społeczno-gospodarczego (HDI)
+
+Dane dotyczące śmierci z podziałem na czynniki ryzyka są ograniczone z dołu (po 2010 roku).
