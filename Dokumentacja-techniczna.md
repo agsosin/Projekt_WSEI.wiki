@@ -20,14 +20,12 @@
 * Wyświetlacz: co najmniej 1440×900 lub 1600×900 (16:9)
 * Procesor: zalecany 1 gigaherc (GHz) lub szybszy procesor x86 lub x64-bit.
 
-## Jupyter Notebook
+## Visual Studio 2019
 ### Minimalne wymagania sprzętowe
-* Te zalecenia są oparte na liczbie użytkowników. Na przykład, jeśli masz 10 użytkowników, otrzymujesz (510 MB * 10) + 2 GB RAM, 10 GB + 10 GB miejsca na dysku i (10 * 0,5) + 0,5 rdzeni procesora. To przewidywane wykorzystanie obejmuje około 8 GB pamięci RAM, 20 GB wolnego miejsca na dysku i 6 rdzeni procesora.
 
-* Z PySpark (Team Studio w wersji 6.2 i nowszych)
-Wymagana pamięć i miejsce na dysku na użytkownika: 1 GB pamięci RAM + 1 GB dysku + 0,5 rdzenia procesora.
-  Narzut serwera: 2-4 GB lub 10% narzutu systemu (cokolwiek jest większe), 0,5 rdzeni procesora, 10 GB miejsca na dysku.
-Wymagania dotyczące portów: Port 8000 plus 5 unikalnych, losowych portów na notebook.
-* Bez PySpark (Team Studio w wersji 6.0 lub 6.1)
-  Wymagana pamięć i miejsce na dysku na użytkownika: 512 MB RAM + 1 GB dysku + 0,5 rdzenia procesora.
-  Narzut serwera: 2-4 GB lub 10% narzutu systemu (cokolwiek jest większe), 0,5 rdzeni procesora, 10 GB miejsca na dysku.
+* Windows 7 / Windows Server 2012 R2 lub nowszy
+* Procesor 1,8 GHz lub szybszy (zalecany czterordzeniowy lub lepszy).
+* 2 GB pamięci RAM; zalecane 8 GB pamięci RAM (co najmniej 2,5 GB w przypadku uruchamiania na maszynie wirtualnej).
+* Miejsce na dysku twardym: minimalnie 800 MB, a maksymalnie 210 GB dostępnego miejsca (w zależności od instalowanych funkcji); typowe instalacje wymagają 20–50 GB wolnego miejsca.
+* Szybkość dysku twardego: aby zwiększyć wydajność, system Windows i program Visual Studio należy zainstalować na dysku półprzewodnikowym (SSD).
+* Karta wideo obsługująca rozdzielczość ekranu co najmniej 720p (1280 x 720); program Visual Studio będzie działać najlepiej przy rozdzielczości WXGA (1366 x 768) lub wyższej.
