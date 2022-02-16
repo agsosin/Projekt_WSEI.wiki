@@ -17,10 +17,12 @@
     * [Struktura plików][strplikow]
     * [Częstotliwość odświeżania danych][refresh]
 4. [Wizualizacja Power BI][powerBI]
-    * Filtry
-    * Design
-    * Przykładowe raporty
+    * [Design][design]
+    * [Filtry][filtry]
+    * [Przykładowe raporty][raporty]
 5. [Dokumentacja techniczna][dok-tech]<br>
+    * [Wymagania][wym-kon]
+    * [Konstrukcja projektu][kon-proj]
 7. [User manual][usermanual]<br>
    * [Wymagania][Wymagania]
    * [Przygotowanie lokalizacji danych][Lokalizacja]
@@ -60,6 +62,7 @@
 [hdi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#HDI
 [firstuse]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#3-pierwsze-uruchomienie
 
+
 [historia]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
 [struktura-bd]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa
@@ -67,3 +70,10 @@
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka
+
+[design]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#design
+[filtry]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#filtry
+[raporty]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#przyk%C5%82adowe-raporty
+
+[wym-kon]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna#wymagania-techniczne-oprogramowania-wykorzystanego-podczas-pracy-nad-projektem
+[kon-proj]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna#konstrukcja-projektu
