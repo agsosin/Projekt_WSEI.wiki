@@ -1,7 +1,7 @@
 # Dokumentacja systemu BI
 1. [Podsumowanie][struktura]
-    *  [Najważniejsze informacje][info]
-    *  [Działanie projektu][raport]
+    *  1. [Najważniejsze informacje][info]
+    *  2. [Działanie projektu][raport]
 2. [Źródła danych][Zrodla]
     * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
@@ -28,9 +28,9 @@
     * [Aktualizacje i przeglądy dokumentu][aktualizacje]<br>
 
 [slownik]: https://github.com/agsosin/Projekt_WSEI/wiki/slownik
-[struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura
-[info]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-najważniejszych-informacji
-[raport]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura#podsumowanie-raportu
+[struktura]: https://github.com/agsosin/Projekt_WSEI/wiki/Podsumowanie
+[info]: https://github.com/agsosin/Projekt_WSEI/wiki/Podsumowanie#podsumowanie-najważniejszych-informacji
+[raport]: https://github.com/agsosin/Projekt_WSEI/wiki/Podsumowanie#podsumowanie-raportu
 [strplikow]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa#struktura-plik%C3%B3w
 [refresh]: https://github.com/agsosin/Projekt_WSEI/wiki/Struktura-bazodanowa#cz%C4%99stotliwo%C5%9B%C4%87-od%C5%9Bwie%C5%BCania-danych
 [zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla
