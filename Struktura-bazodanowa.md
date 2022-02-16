@@ -26,3 +26,15 @@ Dane dotyczące wykorzystanych wskaźników dotyczą ostatniego roku, w którym 
 * Rok 2019 dla wskaźnika rozwoju społeczno-gospodarczego (HDI)
 
 Dane dotyczące śmierci z podziałem na czynniki ryzyka są ograniczone z dołu (po 2010 roku).
+
+# Deployment
+
+Deployment odbywa się w ramach bazy SSISDB; do zakończenia tego kroku niezbędne jest utworzenie nowego katalogu w ramach _Integration Services Catalogue_
+
+Zakończony deployment:
+
+<a href="https://i.ibb.co/jvBX0BT/jobs1.png"><img src="https://i.ibb.co/jvBX0BT/jobs1.png" alt="jobs1" border="0"></a>
+
+Zawartość katalogu po deploymencie:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/4dk0z84/jobs2.png" alt="jobs2" border="0"></a>
