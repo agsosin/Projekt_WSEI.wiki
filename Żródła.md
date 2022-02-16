@@ -1,1 +1,0 @@
-Źródła danych globalnych, pobierane do repozytorium:
