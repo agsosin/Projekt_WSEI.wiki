@@ -5,7 +5,6 @@
 2. [Źródła danych][Zrodla]
     * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
-    * [Metryki i wskaźniki][metrics]
 3. [Transformacja danych][transform]
     * [Dane COVID][transcovid]
     * [Dane geograficzne][transkraje]
