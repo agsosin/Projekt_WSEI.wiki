@@ -1,6 +1,6 @@
 Pliki pobierane z Internetu są zapisywane w obrębie lokalizacji dysku wskazanej przez użytkownika w punkcie "przygotowanie lokalizacji" manuala.
 
-# Przetworzenie danych COVID (_COVID.csv_)
+# Transformacja danych COVID (_COVID.csv_)
 Transformacja pliku z danymi o COVID ogranicza się do usunięcia danych podsumowujących poszczególny region (kod kraju ISO nie występuje w trzyznakowej postaci) oraz usunięcia kolumn, które dostarczają niewielką (poniżej 20% istniejących wartości) ilość danych.
 
 Usunięte kolumny:
@@ -22,7 +22,7 @@ Fragment skryptu:
 
 <a href="https://i.ibb.co/ns2BXrM/Countries.png"><img src="https://i.ibb.co/ns2BXrM/Countries.png" alt="Countries"></a>
 
-# Przetworzenie danych dotyczących wskaźnika rozwoju gospodarczego (HDI) (_HDI.csv_)
+# Transformacja danych dotyczących wskaźnika rozwoju gospodarczego (HDI) (_HDI.csv_)
 Plik pobierany ręcznie.
 W trakcie transformacji, pierwsze 5 linii zostaje usunięte. Dane zostają sprawdzone pod kątem prawidłowości (wiersze z danymi dotyczącymi regionów lub grup krajów zostają usunięte, podobnie jak wiersze bez wskaźnika HDI). Nazwy krajów zawierają początkowe spacje, które zostają usunięte w transformacji. Źródło z danymi HDI nie zawiera informacji o kodzie kraju ISO - informacja ta jest dodana za pomocą połączenia z tabelą _countries.csv_ .
 
@@ -38,7 +38,7 @@ Połączenie danych z danymi _countries.csv_:
 
 <a href="https://i.ibb.co/9WKHrFp/HDI-data-flow.png"><img src="https://i.ibb.co/9WKHrFp/HDI-data-flow.png" alt="HDI-data-flow" border="0"></a>
 
-# Dane dotyczące grypy (_influenza.csv_)
+# Transformacja danych dotyczących grypy (_influenza.csv_)
 
 Podobnie jak wskaźnik HDI, dane grypy nie zawierają nazwy kraju w postaci kodu ISO - jest on dodany za pomocą tabeli _countries.csv_. Ponadto dane zostają zawężone o ogólne ilości zachorowań na grypę, bez podziału na szczepy.
 
@@ -50,7 +50,7 @@ Data flow:
 
 <a href="https://i.ibb.co/G70Qksf/influenza-data-flow.png"><img src="https://i.ibb.co/G70Qksf/influenza-data-flow.png" alt="influenza-data-flow" border="0"></a>
 
-# Dane dotyczące przyczyn śmierci (_no_of_death_by_risk_factor.csv_)
+# Transformacja danych dotyczących przyczyn śmierci (_no_of_death_by_risk_factor.csv_)
 
 Kolumny danych dotyczących przyczyn śmierci nie są usuwane; kasowane są jedynie rekordy starsze niż 2011 rok, ze względu na szybko zmieniającą się sytuację społeczno-ekonomiczną na świecie.
 
@@ -58,7 +58,7 @@ Data flow:
 
 <a href="https://i.ibb.co/RpV5XGs/Death-reason-2011.png"><img src="https://i.ibb.co/RpV5XGs/Death-reason-2011.png" alt="Death-reason-2011" border="0"></a>
 
-# Pozostałe wskaźniki
+# Transformacja pozostałych wskaźników
 
 Do pozostałych wskaźników zaliczają się:
 * Gęstość zaludnienia
