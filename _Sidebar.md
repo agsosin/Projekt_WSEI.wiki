@@ -15,7 +15,7 @@
 3. [Struktura bazodanowa][struktura-bd]
     * [Struktura plików][strplikow]
     * [Częstotliwość odświeżania danych][refresh]
-    * [deployment][deployment]
+    * [Deployment][deployment]
 4. [Wizualizacja Power BI][powerBI]
     * [Design][design]
     * [Filtry][filtry]
