@@ -1,8 +1,7 @@
-# Filtry
-[na podst. 2.2]
-
 # Design
-[inwencja twórcza Justyny]
+
+
+# Filtry
+
 
 # Przykładowe raporty
-[coś per user]
