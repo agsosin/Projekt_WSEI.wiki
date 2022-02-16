@@ -87,8 +87,40 @@
        * W miejsce wartości zmiennej _Database_ wpisz nazwę bazy danych, która zostanie utworzona przez projekt. 
          <br><b>Uwaga:</b> Pierwsze uruchomienie spowoduje usunięcie bazy, jeżeli taka istnieje, oraz zastąpienie jej plikami związanymi z projektem. Upewnij się, że wartość zmiennej _Database_ nie przedstawia jednej z już istniejących w SSMS baz danych.
 
-  3. Uruchom ponownie _Visual Studio_, jak opisano w kroku 3.1.
+  3. Uruchom _SQL Server Management Studio_ (SSMS) i utwórz _Integration Services Catalog_ zgodnie z instrukcją umieszczoną [tutaj](https://docs.microsoft.com/en-us/sql/integration-services/catalog/ssis-catalog?view=sql-server-ver15).   
 
+  4. Zamknij SSMS.
+
+  5. Uruchom ponownie _Visual Studio_, jak opisano w kroku 3.1.
+
+  6. Uruchom projekt, zaczynając od paczki _Execute in order_ (oznaczona jako _Startup Object_).
+
+  
 # 4. Połączenie z Power BI
 
+Poniższe kroki powinny być wykonane dopiero **po** pierwszym uruchomieniu projektu SSIS.
+
+  1. Uruchom Power BI.
+
+  2. Przejdź do _File -> Get data -> SQL Server Database_
+
+<a href="https://i.ibb.co/QCrTY9K/Power-BI-connect-SQL.png"><img src="https://i.ibb.co/QCrTY9K/Power-BI-connect-SQL.png" alt="Power-BI-connect-SQL" height="200"></a>
+
+  3. Uzupełnij dane SQL Server datababase zgodnie z danymi podanymi w projekcie SSIS w poprzednim rozdziale.
+
+<a href="https://i.ibb.co/3fhhVGq/Power-BI-insert.png"><img src="https://i.ibb.co/3fhhVGq/Power-BI-insert.png" alt="Power-BI-insert"></a>
+
+<a href="https://i.ibb.co/t8Th7Jt/Power-BI-project-parameters.png"><img src="https://i.ibb.co/t8Th7Jt/Power-BI-project-parameters.png" alt="Power-BI-project-parameters"></a>
+
+   4. Zaznacz wszystkie tabele i naciśnij _Load_
+
+<a href="https://i.ibb.co/1f8T2x4/Power-BI-nawigator.png"><img src="https://i.ibb.co/1f8T2x4/Power-BI-nawigator.png" alt="Power-BI-nawigator" height="200"></a>
+
+   5. Baza została załadowana.
+
+<a href="https://i.ibb.co/m84PBhN/Power-BI-DB.png"><img src="https://i.ibb.co/m84PBhN/Power-BI-DB.png" alt="Power-BI-DB" height="200"></a>
+
+
 # 5. Odświeżenie danych
+
+[Wymaga uzupełnienia po zakończeniu projektu]
