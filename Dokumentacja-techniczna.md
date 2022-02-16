@@ -1,4 +1,4 @@
-# Wymagania techniczne oprogramowania wykorzystanego podczas pracy nad projektem:
+# Wymagania techniczne oprogramowania wykorzystanego podczas pracy nad projektem
 ## SQL Server 2019Edition
 ### Wymagania sprzętowe:
 * SQL Server wymaga co najmniej 6 GB dostępnego miejsca na dysku twardym.
@@ -29,3 +29,11 @@
 * Miejsce na dysku twardym: minimalnie 800 MB, a maksymalnie 210 GB dostępnego miejsca (w zależności od instalowanych funkcji); typowe instalacje wymagają 20–50 GB wolnego miejsca.
 * Szybkość dysku twardego: aby zwiększyć wydajność, system Windows i program Visual Studio należy zainstalować na dysku półprzewodnikowym (SSD).
 * Karta wideo obsługująca rozdzielczość ekranu co najmniej 720p (1280 x 720); program Visual Studio będzie działać najlepiej przy rozdzielczości WXGA (1366 x 768) lub wyższej.
+
+# Konstrukcja projektu
+
+Projekt SSIS składa się z dwóch części - część obejmująca zadania _extract / transform_ oraz _transform / load_.
+Schemat pierwszej części projektu przedstawiony jest na rysunku 1.
+
+Rys. 1:
+<a href="https://i.ibb.co/261DD0P/Extract-and-Transform.png"><img src="https://i.ibb.co/261DD0P/Extract-and-Transform.png" alt="Extract-and-Transform"></a>
