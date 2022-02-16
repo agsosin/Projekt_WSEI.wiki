@@ -29,7 +29,7 @@
      * [Pobranie danych dot. zachorowalności na grypę][influenza]
      * [Pobranie danych dot. HDI][hdi]
    * [Pierwsze uruchomienie][firstuse]
-   * [Połączenie z Power BI][PowerBI]
+   * [Połączenie z Power BI][Power-BI]
 8. [Słownik][slownik]<br>
 9. [Metryka dokumentu][metryka]<br>
     * [Historia zmian][historia]<br>
@@ -45,7 +45,7 @@
 [dane-zrodla]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#finalne-źródła-danych
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
 [metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wska%C5%BAniki
-[PowerBi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#4-po%C5%82%C4%85czenie-z-power-bi
+[Power-Bi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#4-po%C5%82%C4%85czenie-z-power-bi
 [transform]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych
 [transcovid]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-danych-covid-covidcsv
 [transkraje]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#dane-geograficzne-countriescsv
