@@ -15,6 +15,7 @@
 3. [Struktura bazodanowa][struktura-bd]
     * [Struktura plików][strplikow]
     * [Częstotliwość odświeżania danych][refresh]
+    * [deployment][deployment]
 4. [Wizualizacja Power BI][powerBI]
     * [Design][design]
     * [Filtry][filtry]
@@ -70,6 +71,7 @@
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka
+[deployment]: https://github.com/agsosin/Projekt_WSEI/wiki/Struktura-bazodanowa#deployment
 
 [design]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#design
 [filtry]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#filtry
