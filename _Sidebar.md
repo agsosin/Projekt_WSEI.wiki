@@ -6,7 +6,13 @@
     * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
     * [Metryki i wskaźniki][metrics]
-3. [Przetworzenie danych][transform]
+3. [Transformacja danych][transform]
+    * [Dane COVID][transcovid]
+    * [Dane geograficzne][transkraje]
+    * [Wskaźnik HDI][transhdi]
+    * [Dane dot. grypy][transgrypa]
+    * [Dane dot. przyczyn śmierci][transdf]
+    * [Pozostałe wskaźniki][transinne]
 3. [Struktura bazodanowa][struktura-bd]
     * [Struktura plików][strplikow]
     * [Częstotliwość odświeżania danych][refresh]
@@ -38,7 +44,14 @@
 [info-raport]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#informacje-w-raporcie
 [metrics]: https://github.com/agsosin/Projekt_WSEI/wiki/zrodla#metryki-i-wska%C5%BAniki
 
-[transform]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja
+[transform]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych
+[transcovid]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-danych-covid-covidcsv
+[transkraje]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#dane-geograficzne-countriescsv
+[transhdi]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-danych-dotycz%C4%85cych-wska%C5%BAnika-rozwoju-gospodarczego-hdi-hdicsv
+[transgrypa]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-danych-dotycz%C4%85cych-grypy-influenzacsv
+[transdf]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-danych-dotycz%C4%85cych-przyczyn-%C5%9Bmierci-no_of_death_by_risk_factorcsv
+[transinne]: https://github.com/agsosin/Projekt_WSEI/wiki/transformacja-danych#transformacja-pozosta%C5%82ych-wska%C5%BAnik%C3%B3w
+
 [usermanual]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual
 [Wymagania]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#1-wymagania1
 [Lokalizacja]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#2-przygotowanie-lokalizacji-danych
