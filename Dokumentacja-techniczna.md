@@ -50,7 +50,7 @@ Następnie następuje równoległe przetwarzanie pobranych ręcznie plików (kro
 
 Pliki pobrane automatycznie zostają skasowane po utworzeniu finalnych, transformowanych plików źródłowych do bazy SQL. Rozpakowane i pobrane pliki ręcznie również zostają usunięte, zostawiając jedynie pierwotnie pobraną wersję _.zip_ .
 
-Druga część składa się z załadowania plików przygotowanych w części pierwszej. Uproszczony przepływ danych znajduje się na rysunku 3.
+Druga część składa się z załadowania plików przygotowanych w części pierwszej. Model przepływu danych znajduje się na rysunku 3.
 
 Rys. 3:
 
