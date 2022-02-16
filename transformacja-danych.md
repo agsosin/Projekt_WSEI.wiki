@@ -15,8 +15,8 @@ Data flow:
 
 <a href="https://i.ibb.co/R79HC1G/COVID-flow.png"><img src="https://i.ibb.co/R79HC1G/COVID-flow.png" alt="COVID-flow"></a>
 
-# Lista krajów (_countries.csv_)
-Tabela utworzona ręcznie za pomocą skryptu. Uzupełnia informacje o kodach ISO wśród plików, które ich nie zawierają oraz zawiera informacje i regionach i podregionach świata.
+# Dane geograficzne (_countries.csv_)
+Tabela _countries_ utworzona ręcznie za pomocą skryptu. Uzupełnia informacje o kodach ISO wśród plików, które ich nie zawierają oraz zawiera informacje i regionach i podregionach świata.
 
 Fragment skryptu:
 
