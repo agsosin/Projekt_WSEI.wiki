@@ -1,7 +1,7 @@
 # Dokumentacja systemu BI
 1. [Podsumowanie][struktura]
-    1. [Najważniejsze informacje][info]
-    2. [Działanie projektu][raport]
+    * [Najważniejsze informacje][info]
+    * [Działanie projektu][raport]
 2. [Źródła danych][Zrodla]
     * [Finalne źródła danych][dane-zrodla]
     * [Informacje w raporcie][info-raport]
