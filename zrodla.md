@@ -50,4 +50,3 @@ Na dane dotyczące przyczyn śmierci składają się:
  * dieta uboga w pełne ziarna,
  * dieta uboga w orzechy i ziarna.
 
-# Metryki i wskaźniki
