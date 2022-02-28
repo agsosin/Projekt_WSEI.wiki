@@ -62,20 +62,21 @@
 [influenza]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#influenza
 [hdi]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#HDI
 [firstuse]: https://github.com/agsosin/Projekt_WSEI/wiki/User-manual#3-pierwsze-uruchomienie
+[PowerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/Wizualizacja-danych-w-programie-PowerBI
 
 
 [historia]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#historia-zmian
 [aktualizacje]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka#aktualizacje-i-przegl%C4%85dy-dokumentu
 [struktura-bd]: https://github.com/agsosin/Projekt_WSEI/wiki/struktura-bazodanowa
-[powerBI]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI
+
 [dok-tech]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna
 [dok-sus]: https://github.com/agsosin/Projekt_WSEI/wiki/doc-review/doc-sus
 [metryka]: https://github.com/agsosin/Projekt_WSEI/wiki/metryka
 [deployment]: https://github.com/agsosin/Projekt_WSEI/wiki/Struktura-bazodanowa#deployment
 
-[design]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#design
-[filtry]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#filtry
-[raporty]: https://github.com/agsosin/Projekt_WSEI/wiki/wizualizacja-power-BI#przyk%C5%82adowe-raporty
+[design]: https://github.com/agsosin/Projekt_WSEI/wiki/Wizualizacja-danych-w-programie-PowerBI#design
+[filtry]: https://github.com/agsosin/Projekt_WSEI/wiki/Wizualizacja-danych-w-programie-PowerBI#filtry
+[raporty]: https://github.com/agsosin/Projekt_WSEI/wiki/Wizualizacja-danych-w-programie-PowerBI#przyk%C5%82adowe-raporty
 
 [wym-kon]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna#wymagania-techniczne-oprogramowania-wykorzystanego-podczas-pracy-nad-projektem
 [kon-proj]: https://github.com/agsosin/Projekt_WSEI/wiki/dokumentacja-techniczna#konstrukcja-projektu
